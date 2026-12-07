@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ইচ্ছেঘুড়ি ট্যুর এন্ড ট্রাভেলস — ভ্রমণ এখন আরো সহজ | রংপুর</title>
+<meta name="description" content="ইচ্ছেঘুড়ি ট্যুর এন্ড ট্রাভেলস — রংপুরের লাইসেন্সপ্রাপ্ত ট্যুর অ্যান্ড ট্রাভেলস। সাজেক, কক্সবাজার, বান্দরবান, সিলেট, সুন্দরবনসহ দেশের সেরা গন্তব্যে নিরাপদ ও বাজেট-বান্ধব গ্রুপ ট্যুর। ভ্রমণ এখন আরো সহজ।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#0b3b3a; --teal2:#0e5a54; --emerald:#0e7a6b; --amber:#f2a007; --amber-d:#d98a00;
+  --sand:#fbf8f2; --white:#ffffff; --ink:#1d2b29; --muted:#5b6b68; --line:#e8e2d6;
+  --wa:#25d366; --radius:18px;
+  --shadow:0 10px 30px rgba(11,59,58,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.serif{font-family:'Noto Serif Bengali',serif;line-height:1.35}
+section{padding:72px 0}
+.section-head{text-align:center;max-width:640px;margin:0 auto 44px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1px;color:var(--emerald);background:#e2f3ee;border:1px solid #c6e7dd;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.section-head h2{font-size:clamp(26px,4vw,38px);color:var(--teal)}
+.section-head p{color:var(--muted);margin-top:10px;font-size:17px}
+
+/* ---------- Icons: one consistent line style ---------- */
+.ic{width:20px;height:20px;flex-shrink:0;vertical-align:-4px}
+.ic-sm{width:16px;height:16px}
+.ic-lg{width:26px;height:26px}
+.ic-xl{width:30px;height:30px}
+.ic-fill{fill:currentColor;stroke:none}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand-mark{width:46px;height:46px;border-radius:12px;object-fit:cover;flex-shrink:0;border:1px solid var(--line);background:#fff}
+.brand-name{font-family:'Noto Serif Bengali',serif;font-weight:800;font-size:21px;color:var(--teal);line-height:1.2}
+.brand-sub{font-size:11.5px;color:var(--muted);letter-spacing:.4px}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-weight:600;font-size:15.5px;color:#33413f}
+.nav-links a:hover{color:var(--emerald)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;border-radius:999px;padding:12px 22px;font-size:15.5px;border:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn .ic{width:18px;height:18px}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+.btn-wa:hover{background:#1fb857}
+.btn-amber{background:var(--amber);color:#3a2a00;box-shadow:0 6px 18px rgba(242,160,7,.35)}
+.btn-amber:hover{background:#ffb61e}
+.btn-outline{background:#fff;color:var(--teal);border:2px solid var(--teal)}
+.btn-outline:hover{background:var(--teal);color:#fff}
+.btn-sm{padding:9px 18px;font-size:14.5px}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.hamburger{display:none;background:none;border:none;color:var(--teal);cursor:pointer;padding:6px}
+.hamburger .ic{width:26px;height:26px}
+.hamburger .ic-close{display:none}
+.hamburger.open .ic-menu{display:none}
+.hamburger.open .ic-close{display:block}
+@media(max-width:900px){
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(0,0,0,.08)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 4px;width:100%;border-bottom:1px solid #f0ece2}
+  .nav-links a:last-child{border-bottom:none}
+  .hamburger{display:block}
+  .nav-cta .btn-outline{display:none}
+}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:0;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,31,.42) 0%,rgba(6,32,31,.28) 45%,rgba(6,32,31,.86) 100%)}
+.hero-inner{position:relative;z-index:2;width:100%;padding:110px 20px 64px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(4px);padding:7px 15px;border-radius:999px;font-size:14px;font-weight:600}
+.hero-badge .ic{width:15px;height:15px;color:var(--amber)}
+.hero h1{font-size:clamp(38px,6.4vw,68px);font-weight:800;margin:20px 0 12px;text-shadow:0 3px 24px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--amber)}
+.hero p.lead{font-size:clamp(17px,2.4vw,21px);max-width:620px;color:#eef4f2}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-ctas .btn{padding:14px 26px;font-size:16.5px}
+.hero-trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.hero-trust span{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(4px);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.hero-trust .ic{width:16px;height:16px}
+
+/* ---------- Stats ---------- */
+.stats{background:var(--teal);color:#fff;padding:34px 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stat b{font-family:'Noto Serif Bengali',serif;font-size:clamp(24px,3.4vw,34px);display:block;color:var(--amber)}
+.stat span{font-size:14.5px;color:#cfe3de}
+@media(max-width:640px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:26px 10px}}
+
+/* ---------- Destinations ---------- */
+.dest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.dest-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column}
+.dest-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(11,59,58,.16)}
+.dest-img{position:relative;height:210px;overflow:hidden}
+.dest-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.dest-card:hover .dest-img img{transform:scale(1.06)}
+.dest-price{position:absolute;top:14px;right:14px;background:var(--amber);color:#3a2a00;font-weight:700;font-size:14px;padding:6px 13px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.dest-price.ask{background:#fff;color:var(--teal)}
+.dest-body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.dest-body h3{font-size:21px;color:var(--teal)}
+.dest-body p{color:var(--muted);font-size:15px;margin:7px 0 16px;flex:1}
+.dest-link{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--emerald);font-size:15px}
+.dest-link:hover{color:var(--teal)}
+.dest-link .ic{width:16px;height:16px}
+@media(max-width:900px){.dest-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.dest-grid{grid-template-columns:1fr}.dest-img{height:200px}}
+
+/* ---------- Packages ---------- */
+.packages{background:#fff}
+.pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pkg-card{border:2px solid var(--line);border-radius:22px;overflow:hidden;background:var(--sand);display:flex;flex-direction:column}
+.pkg-card.featured{border-color:var(--amber);box-shadow:0 16px 40px rgba(242,160,7,.18);position:relative}
+.pkg-flag{position:absolute;top:16px;right:-34px;transform:rotate(45deg);background:var(--amber);color:#3a2a00;font-weight:700;font-size:13px;padding:5px 40px;z-index:2}
+.pkg-img{height:240px;overflow:hidden}
+.pkg-img img{width:100%;height:100%;object-fit:cover}
+.pkg-body{padding:26px 28px 28px;display:flex;flex-direction:column;flex:1}
+.pkg-body h3{font-size:25px;color:var(--teal)}
+.pkg-meta{color:var(--muted);font-size:15px;margin-top:4px}
+.pkg-price{margin:16px 0 4px}
+.pkg-price small{display:block;font-size:14px;color:var(--muted)}
+.pkg-price b{font-family:'Noto Serif Bengali',serif;font-size:36px;color:var(--teal)}
+.pkg-price b span{font-size:16px;color:var(--muted);font-family:'Hind Siliguri',sans-serif;font-weight:500}
+.pkg-includes{list-style:none;margin:16px 0 22px;display:grid;gap:9px}
+.pkg-includes li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px}
+.pkg-includes li::before{content:"";background-color:var(--emerald);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");background-size:12px 12px;background-position:center;background-repeat:no-repeat;width:22px;height:22px;border-radius:50%;flex-shrink:0;margin-top:2px}
+.pkg-body .btn{justify-content:center;margin-top:auto}
+@media(max-width:760px){.pkg-grid{grid-template-columns:1fr}}
+
+/* ---------- Why us ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:0 4px 16px rgba(11,59,58,.05)}
+.why-icon{width:58px;height:58px;border-radius:16px;background:#e2f3ee;display:flex;align-items:center;justify-content:center;margin-bottom:16px;color:var(--emerald)}
+.why-icon .ic{width:30px;height:30px}
+.why-card h3{font-size:19px;color:var(--teal);margin-bottom:7px}
+.why-card p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.why-grid{grid-template-columns:1fr}}
+
+/* ---------- Steps ---------- */
+.steps{background:var(--teal);color:#fff}
+.steps .section-head h2{color:#fff}
+.steps .section-head p{color:#cfe3de}
+.steps .eyebrow{background:rgba(255,255,255,.12);color:var(--amber);border-color:rgba(255,255,255,.25)}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:30px 26px;position:relative}
+.step-num{font-family:'Noto Serif Bengali',serif;font-size:44px;font-weight:800;color:var(--amber);line-height:1}
+.step h3{font-size:20px;margin:14px 0 8px}
+.step p{color:#d5e5e0;font-size:15.5px}
+@media(max-width:760px){.step-grid{grid-template-columns:1fr}}
+
+/* ---------- Testimonial ---------- */
+.quote{max-width:820px;margin:0 auto;text-align:center}
+.quote-mark{font-family:'Noto Serif Bengali',serif;font-size:80px;line-height:.6;color:var(--amber)}
+.quote p{font-family:'Noto Serif Bengali',serif;font-size:clamp(20px,3vw,26px);color:var(--teal);line-height:1.6}
+.quote cite{display:block;margin-top:18px;font-style:normal;color:var(--muted);font-size:15px}
+.stars{display:flex;gap:4px;justify-content:center;color:var(--amber);margin-bottom:14px}
+.stars .ic{width:20px;height:20px}
+
+/* ---------- Eid banner ---------- */
+.eid{background:linear-gradient(120deg,#0b3b3a,#0e5a54 55%,#0e7a6b);color:#fff;border-radius:24px;padding:44px 40px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.eid h2{font-size:clamp(24px,3.6vw,34px)}
+.eid h2 span{color:var(--amber)}
+.eid h2 .ic{width:30px;height:30px;color:var(--amber);vertical-align:-5px}
+.eid p{color:#d5e5e0;margin-top:8px;max-width:560px}
+@media(max-width:640px){.eid{padding:32px 24px}}
+
+/* ---------- FAQ ---------- */
+.faq-wrap{max-width:780px;margin:0 auto;display:grid;gap:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;cursor:pointer}
+details summary{font-weight:700;font-size:17px;color:var(--teal);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:24px;color:var(--emerald);flex-shrink:0}
+details[open ] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;font-size:15.5px}
+
+/* ---------- Contact ---------- */
+.contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+.contact-card{background:var(--sand);border:1px solid var(--line);border-radius:22px;padding:30px}
+.contact-card h3{font-size:22px;color:var(--teal);margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.contact-card h3 .ic{color:var(--emerald)}
+.contact-card>p{color:var(--muted);font-size:15px;margin-bottom:20px}
+.phone-row{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;flex-wrap:wrap}
+.phone-row b{font-size:19px;color:var(--teal);letter-spacing:.3px}
+.phone-row small{display:block;color:var(--muted);font-size:13px}
+.phone-actions{display:flex;gap:8px}
+.icon-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;color:#fff}
+.icon-btn .ic{width:20px;height:20px}
+.icon-btn.wa{background:var(--wa)}
+.icon-btn.tel{background:var(--teal)}
+.addr{margin-top:18px;font-size:15.5px;color:var(--ink);display:flex;align-items:flex-start;gap:8px}
+.addr .ic{color:var(--emerald);margin-top:4px}
+.addr b{color:var(--teal)}
+.fb-card{background:linear-gradient(135deg,#0b3b3a,#0e5a54);color:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column}
+.fb-card h3{font-size:22px;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.fb-card p{color:#d5e5e0;font-size:15px;margin-bottom:22px}
+.fb-card .btn{align-self:flex-start;margin-bottom:10px}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+footer{background:#082e2d;color:#b9cfca;padding:44px 0 26px}
+.foot-grid{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.foot-brand{display:flex;gap:14px;align-items:flex-start}
+.foot-brand img{width:48px;height:48px;border-radius:12px;object-fit:cover;flex-shrink:0;background:#fff}
+.foot-brand .brand-name{color:#fff}
+.foot-brand p{font-size:14.5px;max-width:340px;margin-top:10px}
+.foot-brand p .ic{width:15px;height:15px;vertical-align:-2px}
+.foot-links h4{color:#fff;font-size:16px;margin-bottom:12px}
+.foot-links a{display:block;font-size:14.5px;padding:4px 0}
+.foot-links a:hover{color:var(--amber)}
+.demo-line{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:18px;text-align:center;font-size:13.5px;color:#8fb0a9}
+
+/* ---------- Floating WhatsApp ---------- */
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(37,211,102,.5);transition:transform .15s ease}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa .ic{width:30px;height:30px}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:640px){
+  section{padding:54px 0}
+  .hero-inner{padding:84px 20px 52px}
+  .hero-ctas .btn{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#top">
+      <img class="brand-mark" src="images/logo.jpg" alt="ইচ্ছেঘুড়ি ট্যুর এন্ড ট্রাভেলস লোগো">
+      <span>
+        <span class="brand-name">ইচ্ছেঘুড়ি</span><br>
+        <span class="brand-sub">ট্যুর এন্ড ট্রাভেলস • রংপুর</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#destinations">গন্তব্য</a>
+      <a href="#packages">প্যাকেজ</a>
+      <a href="#why">কেন আমরা</a>
+      <a href="#booking">বুকিং</a>
+      <a href="#faq">জিজ্ঞাসা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-outline btn-sm" href="tel:+8801660160911"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>কল করুন</a>
+      <a class="btn btn-wa btn-sm" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a>
+      <button class="hamburger" id="hamburger" aria-label="মেনু"><svg class="ic ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="ic ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1600&q=75&auto=format&fit=crop" alt="সাজেক ভ্যালির মেঘে ঢাকা সবুজ পাহাড়"></div>
+  <div class="container hero-inner">
+    <span class="hero-badge"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>রংপুরের লাইসেন্সপ্রাপ্ত ট্যুর অ্যান্ড ট্রাভেলস</span>
+    <h1>ভ্রমণ এখন<br><span>আরো সহজ</span></h1>
+    <p class="lead">সাজেক, কক্সবাজার, বান্দরবান, সিলেট, সুন্দরবন — দেশের সেরা গন্তব্যে নিরাপদ, আরামদায়ক ও বাজেট-বান্ধব গ্রুপ ট্যুর। পরিবার, বন্ধু আর প্রিয়জন নিয়ে বেরিয়ে পড়ুন নিশ্চিন্তে।</p>
+    <div class="hero-ctas">
+      <a class="btn btn-wa" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp-এ বুক করুন</a>
+      <a class="btn btn-amber" href="#packages">প্যাকেজ দেখুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
+    </div>
+    <div class="hero-trust">
+      <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>২২ হাজার+ ফেসবুক কমিউনিটি</span>
+      <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>নারী ও পরিবারের জন্য নিরাপদ</span>
+      <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>বাজেট-বান্ধব প্যাকেজ</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><b>৭+</b><span>জনপ্রিয় গন্তব্য</span></div>
+    <div class="stat"><b>২২ হাজার+</b><span>ফেসবুক ফলোয়ার</span></div>
+    <div class="stat"><b>১০০%</b><span>নিরাপত্তার অঙ্গীকার</span></div>
+    <div class="stat"><b>ঈদ স্পেশাল</b><span>বিশেষ ট্যুর প্যাকেজ</span></div>
+  </div>
+</div>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">জনপ্রিয় গন্তব্য</span>
+      <h2>কোথায় ঘুরতে যাবেন?</h2>
+      <p>পাহাড়, সমুদ্র, চা-বাগান আর ম্যানগ্রোভ বন — বাংলাদেশের সেরা সব জায়গায় আমাদের নিয়মিত গ্রুপ ট্যুর।</p>
+    </div>
+    <div class="dest-grid">
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/sajek.jpg" alt="সাজেক ভ্যালির মেঘে ঢাকা সবুজ পাহাড়" loading="lazy"><span class="dest-price">জনপ্রতি ৳৪,৯৯০ থেকে</span></div>
+        <div class="dest-body"><h3>সাজেক ভ্যালি</h3><p>মেঘের রাজ্যে সূর্যোদয়, চান্দের গাড়িতে পাহাড়ি পথ আর রিসোর্টে এক রাতের আরাম।</p><a class="dest-link" href="#packages">প্যাকেজ দেখুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/cox.jpg" alt="কক্সবাজার সমুদ্র সৈকত" loading="lazy"><span class="dest-price">জনপ্রতি ৳৫,৯০০ থেকে</span></div>
+        <div class="dest-body"><h3>কক্সবাজার</h3><p>বিশ্বের দীর্ঘতম সমুদ্র সৈকত, সূর্যাস্ত আর সাগরের ঢেউ — এসি স্লিপার বাসে আরামদায়ক যাত্রা।</p><a class="dest-link" href="#packages">প্যাকেজ দেখুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/bandarban.jpg" alt="বান্দরবানের সবুজ পাহাড়" loading="lazy"><span class="dest-price ask">দাম জানতে যোগাযোগ করুন</span></div>
+        <div class="dest-body"><h3>বান্দরবান</h3><p>নীলগিরি, নীলাচল আর পাহাড়ি ঝরনার দেশ — প্রকৃতির কোলে এক অন্যরকম অভিজ্ঞতা।</p><a class="dest-link" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/sylhet.jpg" alt="সিলেটের সবুজ চা-বাগান" loading="lazy"><span class="dest-price ask">দাম জানতে যোগাযোগ করুন</span></div>
+        <div class="dest-body"><h3>সিলেট</h3><p>সবুজ চা-বাগান, জাফলংয়ের স্বচ্ছ পানি আর রাতারগুলের জলাবন — সিলেটের মুগ্ধতা।</p><a class="dest-link" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/sundarbans.jpg" alt="সুন্দরবনের ম্যানগ্রোভ বন ও নদীতে নৌকা" loading="lazy"><span class="dest-price ask">দাম জানতে যোগাযোগ করুন</span></div>
+        <div class="dest-body"><h3>সুন্দরবন</h3><p>বিশ্বের বৃহত্তম ম্যানগ্রোভ বনে নৌ-ভ্রমণ — রয়েল বেঙ্গল টাইগারের দেশে এক রোমাঞ্চকর যাত্রা।</p><a class="dest-link" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/mirinja.jpg" alt="মিরিঞ্জা ভ্যালির সবুজ পাহাড় ও মেঘ" loading="lazy"><span class="dest-price ask">দাম জানতে যোগাযোগ করুন</span></div>
+        <div class="dest-body"><h3>মিরিঞ্জা ভ্যালি</h3><p>মেঘ ছোঁয়া ভ্যালি আর সবুজ পাহাড় — ভোরের মেঘের সমুদ্র দেখার সেরা ঠিকানা।</p><a class="dest-link" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+      <article class="dest-card reveal">
+        <div class="dest-img"><img src="images/thanchi.jpg" alt="থানচির সাঙ্গু নদী ও সবুজ গিরিখাত" loading="lazy"><span class="dest-price ask">দাম জানতে যোগাযোগ করুন</span></div>
+        <div class="dest-body"><h3>থানচি</h3><p>সাঙ্গু নদী, রেমাক্রি আর নাফাখুমের পথে — নৌকা আর পাহাড়ি গ্রামের অফবিট অভিযান।</p><a class="dest-link" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">বিশেষ প্যাকেজ</span>
+      <h2>সবচেয়ে জনপ্রিয় দুটি ট্যুর</h2>
+      <p>দামে সাশ্রয়ী, সেবায় সেরা — আমাদের সবচেয়ে বেশি বুক হওয়া প্যাকেজ দুটি।</p>
+    </div>
+    <div class="pkg-grid">
+      <article class="pkg-card featured reveal">
+        <span class="pkg-flag">সবচেয়ে জনপ্রিয়</span>
+        <div class="pkg-img"><img src="images/sajek.jpg" alt="সাজেক ভ্যালি" loading="lazy"></div>
+        <div class="pkg-body">
+          <h3>সাজেক ভ্যালি ট্যুর</h3>
+          <p class="pkg-meta">মেঘের রাজ্য • রিসোর্টে থাকা • চান্দের গাড়ি</p>
+          <div class="pkg-price"><small>জনপ্রতি মাত্র</small><b>৳৪,৯৯০ <span>থেকে</span></b></div>
+          <ul class="pkg-includes">
+            <li>অভিজ্ঞ গাইড সাথে থাকবেন পুরো ট্যুরে</li>
+            <li>একদিনের রিসোর্টে থাকার ব্যবস্থা</li>
+            <li>চান্দের গাড়িতে পাহাড়ি ভ্রমণ</li>
+            <li>৪ বেলা খাবার অন্তর্ভুক্ত</li>
+          </ul>
+          <a class="btn btn-wa" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%B8%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%95%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%E0%A6%9F%E0%A6%BF%20%E0%A6%AC%E0%A7%81%E0%A6%95%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp-এ বুক করুন</a>
+        </div>
+      </article>
+      <article class="pkg-card reveal">
+        <div class="pkg-img"><img src="images/cox.jpg" alt="কক্সবাজার" loading="lazy"></div>
+        <div class="pkg-body">
+          <h3>কক্সবাজার ট্যুর</h3>
+          <p class="pkg-meta">সমুদ্র সৈকত • হোটেলে থাকা • এসি স্লিপার বাস</p>
+          <div class="pkg-price"><small>জনপ্রতি মাত্র</small><b>৳৫,৯০০ <span>থেকে</span></b></div>
+          <ul class="pkg-includes">
+            <li>এসি স্লিপার বাসে আরামদায়ক যাত্রা</li>
+            <li>হোটেলে থাকার ব্যবস্থা</li>
+            <li>খাবার অন্তর্ভুক্ত</li>
+            <li>সৈকত ও আশপাশ ঘুরে দেখা</li>
+          </ul>
+          <a class="btn btn-wa" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%E0%A6%9F%E0%A6%BF%20%E0%A6%AC%E0%A7%81%E0%A6%95%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp-এ বুক করুন</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">কেন ইচ্ছেঘুড়ি</span>
+      <h2>নিশ্চিন্তে ভ্রমণের ভরসা</h2>
+      <p>আমাদের ভ্রমণকারীরা বারবার ফিরে আসেন — কারণ আমরা কথা রাখি।</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>লাইসেন্সপ্রাপ্ত প্রতিষ্ঠান</h3><p>রংপুরভিত্তিক লাইসেন্সপ্রাপ্ত ট্যুর অ্যান্ড ট্রাভেলস কোম্পানি — আপনার বুকিং সম্পূর্ণ নিরাপদ।</p></div>
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div><h3>অভিজ্ঞ গাইড</h3><p>প্রতিটি ট্যুরে সাথে থাকেন অভিজ্ঞ গাইড, যিনি গন্তব্যের প্রতিটি জায়গা চেনেন হাতের তালুর মতো।</p></div>
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>নারী ও পরিবারের জন্য নিরাপদ</h3><p>নারী ভ্রমণকারী ও পরিবারের নিরাপত্তায় আমরা ১০০% অঙ্গীকারবদ্ধ — নিশ্চিন্তে ঘুরুন।</p></div>
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg></div><h3>বাজেট-বান্ধব প্যাকেজ</h3><p>সাধ্যের মধ্যে সেরা অভিজ্ঞতা — লুকানো কোনো খরচ নেই, যা বলা হয় তাই-ই পাবেন।</p></div>
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a2 2 0 0 1 2-2z"/><path d="M3 11h18"/><path d="M8 4v7"/><path d="M16 4v7"/><circle cx="7.5" cy="18.5" r="1.7"/><circle cx="16.5" cy="18.5" r="1.7"/></svg></div><h3>আরামদায়ক যাত্রা</h3><p>গ্রিন লাইন টুরিস্ট বাসসহ আরামদায়ক পরিবহন — লম্বা পথও যেন মনে হয় ছোট।</p></div>
+      <div class="why-card reveal"><div class="why-icon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>সবার জন্য ট্যুর</h3><p>গ্রুপ ট্যুর, কাপল প্যাকেজ, ফ্যামিলি ট্যুর, কর্পোরেট ও শিক্ষা সফর — আপনার প্রয়োজনমতো আয়োজন।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW BOOKING WORKS -->
+<section class="steps" id="booking">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">বুকিং যেভাবে</span>
+      <h2>মাত্র ৩ ধাপে আপনার ট্যুর নিশ্চিত</h2>
+      <p>কোনো অনলাইন পেমেন্টের ঝামেলা নেই — ফোন বা WhatsApp-এ কথা বলেই বুকিং নিশ্চিত করুন।</p>
+    </div>
+    <div class="step-grid">
+      <div class="step reveal"><div class="step-num">০১</div><h3>WhatsApp বা কল করুন</h3><p>পছন্দের গন্তব্য ও তারিখ জানিয়ে আমাদের WhatsApp-এ মেসেজ করুন বা সরাসরি কল করুন।</p></div>
+      <div class="step reveal"><div class="step-num">০২</div><h3>প্যাকেজ নিশ্চিত করুন</h3><p>আমাদের টিম প্যাকেজের সব বিবরণ, দাম ও তারিখ জানিয়ে আপনার বুকিং নিশ্চিত করবে।</p></div>
+      <div class="step reveal"><div class="step-num">০৩</div><h3>ব্যাগ গুছিয়ে বেরিয়ে পড়ুন</h3><p>নির্ধারিত দিনে নির্ধারিত জায়গা থেকে যাত্রা শুরু — বাকিটা আমাদের দায়িত্ব।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+  <div class="container">
+    <div class="quote reveal">
+      <div class="stars"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+      <div class="quote-mark">“</div>
+      <p>ইচ্ছেঘুড়ির সাথে কক্সবাজার আর বান্দরবান ঘুরে এসেছি — সবকিছু এত গোছানো আর নিরাপদ ছিল যে পুরো ট্রিপটা শুধু উপভোগই করেছি। বাজেটের মধ্যে এত ভালো ব্যবস্থা সত্যিই প্রশংসার যোগ্য।</p>
+      <cite>— আমাদের ফেসবুক কমিউনিটির একজন ভ্রমণকারী</cite>
+    </div>
+  </div>
+</section>
+
+<!-- EID BANNER -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="eid reveal">
+      <div>
+        <h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg> ঈদ স্পেশাল ট্যুর <span>— আসছে!</span></h2>
+        <p>ঈদের ছুটিতে পরিবার আর প্রিয়জন নিয়ে ঘুরে আসুন দেশের সেরা গন্তব্যগুলোতে। ঈদ স্পেশাল প্যাকেজের বিস্তারিত জানতে এখনই যোগাযোগ করুন।</p>
+      </div>
+      <a class="btn btn-amber" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">ঈদ প্যাকেজ জানুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">সাধারণ জিজ্ঞাসা</span>
+      <h2>আপনার প্রশ্নের উত্তর</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="reveal"><summary>নারী ভ্রমণকারীদের নিরাপত্তা কেমন?</summary><p>নারী ভ্রমণকারী ও পরিবারের নিরাপত্তায় আমরা ১০০% অঙ্গীকারবদ্ধ। আমাদের ট্যুরে অভিজ্ঞ গাইড সবসময় সাথে থাকেন এবং থাকা-খাওয়ার ব্যবস্থা নিরাপদ ও মানসম্মত। কোনো চিন্তা ছাড়াই নিশ্চিন্তে ভ্রমণ করতে পারবেন।</p></details>
+      <details class="reveal"><summary>কাপল প্যাকেজ কি আছে?</summary><p>হ্যাঁ, কাপলদের জন্য বিশেষ প্যাকেজের ব্যবস্থা আছে। কাপল প্যাকেজের দাম ও বিবরণ জানতে WhatsApp-এ মেসেজ করুন — আপনার পছন্দমতো সাজিয়ে দেওয়া হবে।</p></details>
+      <details class="reveal"><summary>বুকিং কিভাবে নিশ্চিত হয়?</summary><p>কোনো অনলাইন পেমেন্টের প্রয়োজন নেই। WhatsApp-এ মেসেজ করুন বা ফোনে কল করুন — আমাদের টিম প্যাকেজ, তারিখ ও দাম জানিয়ে আপনার বুকিং ফোনেই নিশ্চিত করে দেবে।</p></details>
+      <details class="reveal"><summary>প্যাকেজের দামে কী কী অন্তর্ভুক্ত?</summary><p>প্যাকেজভেদে অন্তর্ভুক্ত সুবিধা আলাদা — যেমন সাজেক প্যাকেজে অভিজ্ঞ গাইড, রিসোর্টে থাকা, চান্দের গাড়ি ও ৪ বেলা খাবার; কক্সবাজার প্যাকেজে এসি স্লিপার বাস, হোটেল ও খাবার। প্রতিটি প্যাকেজের বিবরণ বুকিংয়ের সময় পরিষ্কার করে জানিয়ে দেওয়া হয়।</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">যোগাযোগ</span>
+      <h2>আজই বুক করুন</h2>
+      <p>কল করুন বা WhatsApp-এ মেসেজ করুন — আমরা আছি আপনার ভ্রমণের পাশে।</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <h3><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>বুকিং হটলাইন</h3>
+        <p>সকাল থেকে রাত — যেকোনো সময় কল বা WhatsApp করুন।</p>
+        <div class="phone-row">
+          <div><b>০১৬৬০-১৬০৯১১</b><small>বুকিং ও তথ্য</small></div>
+          <div class="phone-actions">
+            <a class="icon-btn wa" href="https://wa.me/8801660160911" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+            <a class="icon-btn tel" href="tel:+8801660160911" aria-label="কল করুন"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+          </div>
+        </div>
+        <div class="phone-row">
+          <div><b>০১৬২২-৩৪৭৪৩৫</b><small>বুকিং ও তথ্য</small></div>
+          <div class="phone-actions">
+            <a class="icon-btn wa" href="https://wa.me/8801622347435" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+            <a class="icon-btn tel" href="tel:+8801622347435" aria-label="কল করুন"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+          </div>
+        </div>
+        <p class="addr"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><b>অফিস:</b> জনতা ব্যাংক সংলগ্ন, লালবাগ, রংপুর</span></p>
+      </div>
+      <div class="fb-card reveal">
+        <h3><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>ফেসবুক কমিউনিটি</h3>
+        <p>২২ হাজার+ ভ্রমণপ্রেমীর পরিবার — আমাদের ট্যুরের ছবি, ভিডিও আর ভ্রমণকারীদের অভিজ্ঞতা দেখুন ফেসবুকে।</p>
+        <a class="btn btn-amber" href="https://www.facebook.com/iccheghuri.tours" target="_blank" rel="noopener">ফেসবুক পেজ দেখুন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a class="btn btn-outline" style="border-color:#fff;color:#fff;background:transparent" href="https://www.facebook.com/groups/iccheghuri.community" target="_blank" rel="noopener">কমিউনিটি গ্রুপে যোগ দিন <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="images/logo.jpg" alt="ইচ্ছেঘুড়ি ট্যুর এন্ড ট্রাভেলস লোগো">
+        <div>
+          <span class="brand-name">ইচ্ছেঘুড়ি ট্যুর এন্ড ট্রাভেলস</span>
+          <p>ভ্রমণ এখন আরো সহজ — রংপুরের লাইসেন্সপ্রাপ্ত ট্যুর অ্যান্ড ট্রাভেলস।</p>
+          <p style="margin-top:8px"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> জনতা ব্যাংক সংলগ্ন, লালবাগ, রংপুর<br><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> ০১৬৬০-১৬০৯১১ • ০১৬২২-৩৪৭৪৩৫</p>
+        </div>
+      </div>
+      <div class="foot-links">
+        <h4>দ্রুত লিংক</h4>
+        <a href="#destinations">গন্তব্য</a>
+        <a href="#packages">প্যাকেজ</a>
+        <a href="#booking">বুকিং</a>
+        <a href="#faq">জিজ্ঞাসা</a>
+      </div>
+      <div class="foot-links">
+        <h4>যোগাযোগ</h4>
+        <a href="https://www.facebook.com/iccheghuri.tours" target="_blank" rel="noopener">ফেসবুক পেজ</a>
+        <a href="https://www.facebook.com/groups/iccheghuri.community" target="_blank" rel="noopener">কমিউনিটি গ্রুপ</a>
+        <a href="https://wa.me/8801660160911" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <p class="demo-line">ডেমো ওয়েবসাইট — NORTH Developer RNG</p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/8801660160911?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%98%E0%A7%81%E0%A6%A1%E0%A6%BC%E0%A6%BF%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AD%E0%A7%87%E0%A6%B2%E0%A6%B8%E0%A7%87%E0%A6%B0%20%E0%A6%9F%E0%A7%81%E0%A7%9F%E0%A6%B0%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener" aria-label="WhatsApp-এ মেসেজ করুন"><svg class="ic ic-fill" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<script>
+// Mobile nav toggle
+document.getElementById('hamburger').addEventListener('click', function(){
+  document.getElementById('navLinks').classList.toggle('open');
+  this.classList.toggle('open');
+});
+document.querySelectorAll('#navLinks a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.getElementById('navLinks').classList.remove('open');
+    document.getElementById('hamburger').classList.remove('open');
+  });
+});
+// Reveal on scroll
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); io.unobserve(e.target); } });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
